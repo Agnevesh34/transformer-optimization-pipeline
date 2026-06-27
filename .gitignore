@@ -1,0 +1,4 @@
+venv/
+onnx_model_dir/
+__pycache__/
+*.p
